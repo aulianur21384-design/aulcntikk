@@ -1,0 +1,2 @@
+# aulcntikk
+project belanja online
